@@ -1,4 +1,4 @@
-# Env file (SECRET)
+# Environment variables
 .env
 
 # Python cache
@@ -11,6 +11,14 @@ logs/
 # OS files
 .DS_Store
 
-# IDE settings (Cursor / VS Code)
+# IDE
 .vscode/
+
+# Vector DB (IMPORTANT)
+vector_index.faiss
+*.faiss
+
+# Python venv
+venv/
+.env/
 
