@@ -1,0 +1,16 @@
+# Env file (SECRET)
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+
+# IDE settings (Cursor / VS Code)
+.vscode/
+
